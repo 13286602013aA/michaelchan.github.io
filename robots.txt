@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://michaelchan.github.io//sitemap.xml
